@@ -1,0 +1,17 @@
+﻿unit,scope,model,n,groups,HHI_10000,CR3_pct,CR5_pct,CR10_pct
+branches,all_bbox,organization,403,329,54.74,7.69,11.17,16.38
+branches,all_bbox,brand_or_organization,403,319,86.14,11.66,14.39,19.35
+branches,inside_mkad_approx,organization,208,175,83.67,8.65,12.98,19.71
+branches,inside_mkad_approx,brand_or_organization,208,171,125.28,12.98,16.83,22.6
+branches,inside_without_border,organization,199,166,89.14,9.05,13.57,20.6
+branches,inside_without_border,brand_or_organization,199,162,134.59,13.57,17.59,23.62
+branches,inside_plus_border,organization,228,192,79.26,8.77,13.16,19.3
+branches,inside_plus_border,brand_or_organization,228,186,131.96,14.04,17.54,22.81
+coordinate_sites,all_bbox,organization,399,327,54.21,7.52,11.03,16.29
+coordinate_sites,all_bbox,brand_or_organization,399,317,84.36,11.53,14.29,19.3
+coordinate_sites,inside_mkad_approx,organization,207,175,81.45,8.21,12.56,19.32
+coordinate_sites,inside_mkad_approx,brand_or_organization,207,171,119.26,12.56,16.43,22.22
+coordinate_sites,inside_without_border,organization,198,166,86.73,8.59,13.13,20.2
+coordinate_sites,inside_without_border,brand_or_organization,198,162,128.05,13.13,17.17,23.23
+coordinate_sites,inside_plus_border,organization,226,191,77.92,8.41,12.83,19.03
+coordinate_sites,inside_plus_border,brand_or_organization,226,185,126.87,13.72,17.26,22.57

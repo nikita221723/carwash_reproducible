@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+.DS_Store
+.ipynb_checkpoints/
+data/raw/2gis_runs/
+data/raw/2gis/target_cache/

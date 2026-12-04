@@ -1,0 +1,19 @@
+{
+  "branches": 403,
+  "sites": 399,
+  "collision_groups": 4,
+  "inside_branches": 208,
+  "inside_sites": 207,
+  "outside_sites": 192,
+  "border_sites": 28,
+  "inside_border_sites": 9,
+  "outside_border_sites": 19,
+  "duplicate_candidate_pairs": 22,
+  "near_pairs_noncollision": 18,
+  "automatic_branches": 68,
+  "robot_named_branches": 17,
+  "nearest_inside_to_all_median_m": 773.2,
+  "nearest_all_median_m": 609.6,
+  "confirmed_relevance_branches": 102,
+  "api_requests": 0
+}
